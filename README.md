@@ -12,13 +12,9 @@
 
 ## Sobre mim
 
-Profissional com experiência em **Finanças e Controladoria**, atualmente direcionando minha carreira para **Data Analytics e Business Intelligence**.
+Sou profissional formado em Administração, com experiência nas áreas de Finanças e Controladoria, atualmente direcionando minha carreira para Análise de Dados e Business Intelligence.
 
-Minha experiência profissional me proporcionou forte visão de negócio, trabalhando com **indicadores, orçamento, fluxo de caixa, análise de custos e relatórios gerenciais para suporte à tomada de decisão**.
-
-Atualmente desenvolvo projetos de **Análise de Dados, Business Intelligence, ETL e automação**, utilizando Python, SQL, Power BI e Excel.
-
-Meu foco é transformar dados em **informações, indicadores e insights que apoiem decisões de negócio**.
+Tenho interesse em transformar dados em informações estratégicas, desenvolver soluções inteligentes e automatizar processos para apoiar a tomada de decisão.
 
 ---
 
